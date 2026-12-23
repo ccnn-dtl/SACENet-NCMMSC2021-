@@ -1,0 +1,223 @@
+{
+  "experiment": "sequence_model_tuning_8cfg",
+  "seed": 42,
+  "segment_length": 3000,
+  "batch_size": 16,
+  "tune_epochs": 30,
+  "final_epochs": 30,
+  "learning_rate": 0.001,
+  "dropout": 0.3,
+  "models": [
+    "CNN1D",
+    "BiLSTM",
+    "SACENet",
+    "Transformer",
+    "CNNTransformer"
+  ],
+  "model_configs": {
+    "CNN1D": [
+      {
+        "cnn_filters": 32,
+        "cnn_kernel": 3,
+        "dropout": 0.2
+      },
+      {
+        "cnn_filters": 32,
+        "cnn_kernel": 3,
+        "dropout": 0.3
+      },
+      {
+        "cnn_filters": 32,
+        "cnn_kernel": 5,
+        "dropout": 0.2
+      },
+      {
+        "cnn_filters": 32,
+        "cnn_kernel": 5,
+        "dropout": 0.3
+      },
+      {
+        "cnn_filters": 64,
+        "cnn_kernel": 3,
+        "dropout": 0.2
+      },
+      {
+        "cnn_filters": 64,
+        "cnn_kernel": 3,
+        "dropout": 0.3
+      },
+      {
+        "cnn_filters": 64,
+        "cnn_kernel": 5,
+        "dropout": 0.2
+      },
+      {
+        "cnn_filters": 64,
+        "cnn_kernel": 5,
+        "dropout": 0.3
+      }
+    ],
+    "BiLSTM": [
+      {
+        "lstm_units": 32,
+        "dropout": 0.2
+      },
+      {
+        "lstm_units": 32,
+        "dropout": 0.3
+      },
+      {
+        "lstm_units": 64,
+        "dropout": 0.2
+      },
+      {
+        "lstm_units": 64,
+        "dropout": 0.3
+      },
+      {
+        "lstm_units": 96,
+        "dropout": 0.2
+      },
+      {
+        "lstm_units": 96,
+        "dropout": 0.3
+      },
+      {
+        "lstm_units": 128,
+        "dropout": 0.2
+      },
+      {
+        "lstm_units": 128,
+        "dropout": 0.3
+      }
+    ],
+    "SACENet": [
+      {
+        "cnn_filters": 32,
+        "cnn_kernel": 3,
+        "lstm_units": 64
+      },
+      {
+        "cnn_filters": 32,
+        "cnn_kernel": 3,
+        "lstm_units": 128
+      },
+      {
+        "cnn_filters": 32,
+        "cnn_kernel": 5,
+        "lstm_units": 64
+      },
+      {
+        "cnn_filters": 32,
+        "cnn_kernel": 5,
+        "lstm_units": 128
+      },
+      {
+        "cnn_filters": 64,
+        "cnn_kernel": 3,
+        "lstm_units": 64
+      },
+      {
+        "cnn_filters": 64,
+        "cnn_kernel": 3,
+        "lstm_units": 128
+      },
+      {
+        "cnn_filters": 64,
+        "cnn_kernel": 5,
+        "lstm_units": 64
+      },
+      {
+        "cnn_filters": 64,
+        "cnn_kernel": 5,
+        "lstm_units": 128
+      }
+    ],
+    "Transformer": [
+      {
+        "d_model": 32,
+        "num_layers": 1,
+        "nhead": 2
+      },
+      {
+        "d_model": 32,
+        "num_layers": 1,
+        "nhead": 4
+      },
+      {
+        "d_model": 32,
+        "num_layers": 2,
+        "nhead": 2
+      },
+      {
+        "d_model": 32,
+        "num_layers": 2,
+        "nhead": 4
+      },
+      {
+        "d_model": 64,
+        "num_layers": 1,
+        "nhead": 2
+      },
+      {
+        "d_model": 64,
+        "num_layers": 1,
+        "nhead": 4
+      },
+      {
+        "d_model": 64,
+        "num_layers": 2,
+        "nhead": 2
+      },
+      {
+        "d_model": 64,
+        "num_layers": 2,
+        "nhead": 4
+      }
+    ],
+    "CNNTransformer": [
+      {
+        "d_model": 32,
+        "num_layers": 1,
+        "dropout": 0.2
+      },
+      {
+        "d_model": 32,
+        "num_layers": 1,
+        "dropout": 0.3
+      },
+      {
+        "d_model": 32,
+        "num_layers": 2,
+        "dropout": 0.2
+      },
+      {
+        "d_model": 32,
+        "num_layers": 2,
+        "dropout": 0.3
+      },
+      {
+        "d_model": 64,
+        "num_layers": 1,
+        "dropout": 0.2
+      },
+      {
+        "d_model": 64,
+        "num_layers": 1,
+        "dropout": 0.3
+      },
+      {
+        "d_model": 64,
+        "num_layers": 2,
+        "dropout": 0.2
+      },
+      {
+        "d_model": 64,
+        "num_layers": 2,
+        "dropout": 0.3
+      }
+    ]
+  },
+  "feature_index": "D:\\NCMMSC2021模型对比_序列模型调参\\数据\\sequence_features_index_seed42.csv",
+  "result_dir": "D:\\NCMMSC2021模型对比_序列模型调参\\结果\\seed_42_8cfg"
+}

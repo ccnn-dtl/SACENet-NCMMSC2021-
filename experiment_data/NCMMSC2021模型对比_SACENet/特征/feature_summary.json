@@ -1,0 +1,18 @@
+{
+  "task": "NCMMSC2021 three-class SACENet",
+  "split_seed": 2024,
+  "num_files": 123,
+  "num_failed": 0,
+  "mfcc_dim": 39,
+  "temporal_dim": 4,
+  "split_counts": {
+    "train": 86,
+    "test": 25,
+    "val": 12
+  },
+  "label_counts": {
+    "MCI": 53,
+    "HC": 44,
+    "AD": 26
+  }
+}

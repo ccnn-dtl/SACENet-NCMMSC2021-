@@ -1,0 +1,61 @@
+{
+  "CNN1D": {
+    "config_id": 4,
+    "config": {
+      "cnn_filters": 32,
+      "cnn_kernel": 5,
+      "dropout": 0.3
+    },
+    "cv_auc_mean": 0.8499111999111999,
+    "cv_auc_std": 0.08708777595943136,
+    "cv_macro_f1_mean": 0.6726436526436527,
+    "cv_accuracy_mean": 0.6875816993464052
+  },
+  "BiLSTM": {
+    "config_id": 2,
+    "config": {
+      "lstm_units": 32,
+      "dropout": 0.3
+    },
+    "cv_auc_mean": 0.8293829318829319,
+    "cv_auc_std": 0.05384137425561062,
+    "cv_macro_f1_mean": 0.6930088430088431,
+    "cv_accuracy_mean": 0.6980392156862746
+  },
+  "SACENet": {
+    "config_id": 7,
+    "config": {
+      "cnn_filters": 64,
+      "cnn_kernel": 5,
+      "lstm_units": 64
+    },
+    "cv_auc_mean": 0.8204695304695304,
+    "cv_auc_std": 0.05006388987349449,
+    "cv_macro_f1_mean": 0.6539948939948939,
+    "cv_accuracy_mean": 0.6751633986928105
+  },
+  "Transformer": {
+    "config_id": 5,
+    "config": {
+      "d_model": 64,
+      "num_layers": 1,
+      "nhead": 2
+    },
+    "cv_auc_mean": 0.7979824804824804,
+    "cv_auc_std": 0.08059854298690722,
+    "cv_macro_f1_mean": 0.6127923927923927,
+    "cv_accuracy_mean": 0.6411764705882355
+  },
+  "CNNTransformer": {
+    "config_id": 1,
+    "config": {
+      "d_model": 32,
+      "num_layers": 1,
+      "dropout": 0.2
+    },
+    "cv_auc_mean": 0.8057179857179857,
+    "cv_auc_std": 0.06592900833062307,
+    "cv_macro_f1_mean": 0.6758078958078959,
+    "cv_accuracy_mean": 0.6862745098039216
+  }
+}

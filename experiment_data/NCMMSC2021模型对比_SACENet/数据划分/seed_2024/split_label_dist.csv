@@ -1,0 +1,10 @@
+﻿split,label_id,label_str,count
+test,0,HC,9
+test,1,MCI,11
+test,2,AD,5
+train,0,HC,31
+train,1,MCI,37
+train,2,AD,18
+val,0,HC,4
+val,1,MCI,5
+val,2,AD,3
